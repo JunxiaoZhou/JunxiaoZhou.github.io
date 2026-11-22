@@ -1,7 +1,7 @@
 {
   "authorId": "XsS_vrgAAAAJ",
   "citations": {
-    "all": 3329
+    "all": 3339
   },
   "hIndex": {
     "all": 26
@@ -13,11 +13,11 @@
     },
     {
       "title": "Metasurface enabled quantum edge detection",
-      "citedBy": 267
+      "citedBy": 268
     },
     {
       "title": "Generation of perfect vortex and vector beams based on Pancharatnam-Berry phase elements",
-      "citedBy": 267
+      "citedBy": 268
     },
     {
       "title": "Two-dimensional optical spatial differentiation and high-contrast imaging",
@@ -25,11 +25,11 @@
     },
     {
       "title": "Ultrasensitive and real-time detection of chemical reaction rate based on the photonic spin Hall effect",
-      "citedBy": 158
+      "citedBy": 159
     },
     {
       "title": "Spatial differential operation and edge detection based on the geometric spin Hall effect of light",
-      "citedBy": 144
+      "citedBy": 145
     },
     {
       "title": "Broadband photonic spin Hall meta-lens",
@@ -73,7 +73,7 @@
     },
     {
       "title": "Single-shot quantitative amplitude and phase imaging based on a pair of all-dielectric metasurfaces",
-      "citedBy": 67
+      "citedBy": 68
     },
     {
       "title": "Optical integration of Pancharatnam-Berry phase lens and dynamical phase lens",
@@ -85,11 +85,11 @@
     },
     {
       "title": "A review on optical torques: from engineered light fields to objects",
-      "citedBy": 37
+      "citedBy": 38
     },
     {
       "title": "Measurements of Pancharatnam–Berry phase in mode transformations on hybrid-order Poincaré sphere",
-      "citedBy": 36
+      "citedBy": 37
     },
     {
       "title": "Realization of spin-dependent splitting with arbitrary intensity patterns based on all-dielectric metasurfaces",
@@ -116,12 +116,12 @@
       "citedBy": 24
     },
     {
-      "title": "Super resolution label-free dark-field microscopy by deep learning",
+      "title": "Deep Learning Assisted Plasmonic Dark-Field Microscopy for Super-Resolution Label-Free Imaging",
       "citedBy": 24
     },
     {
-      "title": "Deep Learning Assisted Plasmonic Dark-Field Microscopy for Super-Resolution Label-Free Imaging",
-      "citedBy": 23
+      "title": "Super resolution label-free dark-field microscopy by deep learning",
+      "citedBy": 24
     },
     {
       "title": "Kerr metasurface enabled by metallic quantum wells",
@@ -129,7 +129,7 @@
     },
     {
       "title": "Geometric phase Doppler effect: when structured light meets rotating structured materials",
-      "citedBy": 21
+      "citedBy": 22
     },
     {
       "title": "Varifocal Meta‐Lens for Multifunctional Focusing and Imaging",
@@ -168,15 +168,15 @@
       "citedBy": 10
     },
     {
+      "title": "Plan meta-objective for sub-micron quantitative phase imaging",
+      "citedBy": 9
+    },
+    {
       "title": "Compact photonic spin filters",
       "citedBy": 9
     },
     {
       "title": "Varifocal Alvarez metalens array for adaptive light-field imaging",
-      "citedBy": 8
-    },
-    {
-      "title": "Plan meta-objective for sub-micron quantitative phase imaging",
       "citedBy": 8
     },
     {
