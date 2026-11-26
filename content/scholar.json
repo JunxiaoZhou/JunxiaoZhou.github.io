@@ -1,7 +1,7 @@
 {
   "authorId": "XsS_vrgAAAAJ",
   "citations": {
-    "all": 3344
+    "all": 3346
   },
   "hIndex": {
     "all": 26
@@ -113,7 +113,7 @@
     },
     {
       "title": "Meta-Device for Field-of-View Tunability via Adaptive Optical Spatial Differentiation",
-      "citedBy": 24
+      "citedBy": 25
     },
     {
       "title": "Deep Learning Assisted Plasmonic Dark-Field Microscopy for Super-Resolution Label-Free Imaging",
@@ -132,11 +132,11 @@
       "citedBy": 22
     },
     {
-      "title": "Varifocal Meta‐Lens for Multifunctional Focusing and Imaging",
-      "citedBy": 20
+      "title": "Tunable meta-device for large depth of field quantitative phase imaging",
+      "citedBy": 21
     },
     {
-      "title": "Tunable meta-device for large depth of field quantitative phase imaging",
+      "title": "Varifocal Meta‐Lens for Multifunctional Focusing and Imaging",
       "citedBy": 20
     },
     {
