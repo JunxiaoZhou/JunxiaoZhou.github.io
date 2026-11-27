@@ -1,7 +1,7 @@
 {
   "authorId": "XsS_vrgAAAAJ",
   "citations": {
-    "all": 3346
+    "all": 3349
   },
   "hIndex": {
     "all": 26
@@ -21,7 +21,7 @@
     },
     {
       "title": "Two-dimensional optical spatial differentiation and high-contrast imaging",
-      "citedBy": 188
+      "citedBy": 189
     },
     {
       "title": "Ultrasensitive and real-time detection of chemical reaction rate based on the photonic spin Hall effect",
@@ -65,7 +65,7 @@
     },
     {
       "title": "Metasurface enabled high-order differentiator",
-      "citedBy": 87
+      "citedBy": 88
     },
     {
       "title": "Nonlinear computational edge detection metalens",
@@ -148,15 +148,15 @@
       "citedBy": 17
     },
     {
+      "title": "Speckle structured illumination endoscopy with enhanced resolution at wide field of view and depth of field",
+      "citedBy": 17
+    },
+    {
       "title": "Manipulating the spin-dependent splitting by geometric Doppler effect",
       "citedBy": 17
     },
     {
       "title": "Advanced Quantitative Phase Microscopy Achieved with Spatial Multiplexing and a Metasurface",
-      "citedBy": 16
-    },
-    {
-      "title": "Speckle structured illumination endoscopy with enhanced resolution at wide field of view and depth of field",
       "citedBy": 16
     },
     {
