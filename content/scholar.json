@@ -1,7 +1,7 @@
 {
   "authorId": "XsS_vrgAAAAJ",
   "citations": {
-    "all": 3351
+    "all": 3359
   },
   "hIndex": {
     "all": 26
@@ -9,7 +9,7 @@
   "articles": [
     {
       "title": "Optical edge detection based on high-efficiency dielectric metasurface",
-      "citedBy": 548
+      "citedBy": 549
     },
     {
       "title": "Metasurface enabled quantum edge detection",
@@ -21,7 +21,7 @@
     },
     {
       "title": "Two-dimensional optical spatial differentiation and high-contrast imaging",
-      "citedBy": 189
+      "citedBy": 190
     },
     {
       "title": "Ultrasensitive and real-time detection of chemical reaction rate based on the photonic spin Hall effect",
@@ -29,7 +29,7 @@
     },
     {
       "title": "Spatial differential operation and edge detection based on the geometric spin Hall effect of light",
-      "citedBy": 145
+      "citedBy": 146
     },
     {
       "title": "Broadband photonic spin Hall meta-lens",
@@ -45,7 +45,7 @@
     },
     {
       "title": "Goos–Hänchen effect enabled optical differential operation and image edge detection",
-      "citedBy": 107
+      "citedBy": 108
     },
     {
       "title": "Advanced Manufacturing of Dielectric Meta-devices",
@@ -53,11 +53,11 @@
     },
     {
       "title": "Wavelength-independent optical fully differential operation based on the spin–orbit interaction of light",
-      "citedBy": 97
+      "citedBy": 98
     },
     {
       "title": "Fourier optical spin splitting microscopy",
-      "citedBy": 93
+      "citedBy": 94
     },
     {
       "title": "Optical analog computing of two-dimensional spatial differentiation based on the Brewster effect",
@@ -65,7 +65,7 @@
     },
     {
       "title": "Metasurface enabled high-order differentiator",
-      "citedBy": 88
+      "citedBy": 89
     },
     {
       "title": "Nonlinear computational edge detection metalens",
@@ -73,7 +73,7 @@
     },
     {
       "title": "Single-shot quantitative amplitude and phase imaging based on a pair of all-dielectric metasurfaces",
-      "citedBy": 68
+      "citedBy": 69
     },
     {
       "title": "Optical integration of Pancharatnam-Berry phase lens and dynamical phase lens",
