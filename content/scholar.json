@@ -1,7 +1,7 @@
 {
   "authorId": "XsS_vrgAAAAJ",
   "citations": {
-    "all": 3359
+    "all": 3363
   },
   "hIndex": {
     "all": 26
@@ -37,7 +37,7 @@
     },
     {
       "title": "Roadmap on electromagnetic metamaterials and metasurfaces",
-      "citedBy": 125
+      "citedBy": 126
     },
     {
       "title": "Generation of Airy vortex and Airy vector beams based on the modulation of dynamic and geometric phases",
@@ -45,7 +45,7 @@
     },
     {
       "title": "Goos–Hänchen effect enabled optical differential operation and image edge detection",
-      "citedBy": 108
+      "citedBy": 109
     },
     {
       "title": "Advanced Manufacturing of Dielectric Meta-devices",
@@ -61,7 +61,7 @@
     },
     {
       "title": "Optical analog computing of two-dimensional spatial differentiation based on the Brewster effect",
-      "citedBy": 90
+      "citedBy": 91
     },
     {
       "title": "Metasurface enabled high-order differentiator",
@@ -105,7 +105,7 @@
     },
     {
       "title": "Visible and near-infrared dual band switchable metasurface edge imaging",
-      "citedBy": 28
+      "citedBy": 29
     },
     {
       "title": "A spin controlled wavefront shaping metasurface with low dispersion in visible frequencies",
