@@ -1,7 +1,7 @@
 {
   "authorId": "XsS_vrgAAAAJ",
   "citations": {
-    "all": 3382
+    "all": 3395
   },
   "hIndex": {
     "all": 26
@@ -9,11 +9,11 @@
   "articles": [
     {
       "title": "Optical edge detection based on high-efficiency dielectric metasurface",
-      "citedBy": 552
+      "citedBy": 553
     },
     {
       "title": "Metasurface enabled quantum edge detection",
-      "citedBy": 270
+      "citedBy": 272
     },
     {
       "title": "Generation of perfect vortex and vector beams based on Pancharatnam-Berry phase elements",
@@ -37,7 +37,7 @@
     },
     {
       "title": "Roadmap on electromagnetic metamaterials and metasurfaces",
-      "citedBy": 128
+      "citedBy": 129
     },
     {
       "title": "Generation of Airy vortex and Airy vector beams based on the modulation of dynamic and geometric phases",
@@ -56,12 +56,12 @@
       "citedBy": 98
     },
     {
-      "title": "Fourier optical spin splitting microscopy",
-      "citedBy": 95
+      "title": "Metasurface enabled high-order differentiator",
+      "citedBy": 96
     },
     {
-      "title": "Metasurface enabled high-order differentiator",
-      "citedBy": 93
+      "title": "Fourier optical spin splitting microscopy",
+      "citedBy": 95
     },
     {
       "title": "Optical analog computing of two-dimensional spatial differentiation based on the Brewster effect",
@@ -85,18 +85,18 @@
     },
     {
       "title": "A review on optical torques: from engineered light fields to objects",
-      "citedBy": 38
+      "citedBy": 40
     },
     {
       "title": "Measurements of Pancharatnam–Berry phase in mode transformations on hybrid-order Poincaré sphere",
       "citedBy": 37
     },
     {
-      "title": "Eagle‐Eye Inspired Meta‐Device for Phase Imaging",
-      "citedBy": 33
+      "title": "Realization of spin-dependent splitting with arbitrary intensity patterns based on all-dielectric metasurfaces",
+      "citedBy": 34
     },
     {
-      "title": "Realization of spin-dependent splitting with arbitrary intensity patterns based on all-dielectric metasurfaces",
+      "title": "Eagle‐Eye Inspired Meta‐Device for Phase Imaging",
       "citedBy": 33
     },
     {
@@ -116,11 +116,11 @@
       "citedBy": 25
     },
     {
-      "title": "Deep Learning Assisted Plasmonic Dark-Field Microscopy for Super-Resolution Label-Free Imaging",
-      "citedBy": 24
+      "title": "Super resolution label-free dark-field microscopy by deep learning",
+      "citedBy": 25
     },
     {
-      "title": "Super resolution label-free dark-field microscopy by deep learning",
+      "title": "Deep Learning Assisted Plasmonic Dark-Field Microscopy for Super-Resolution Label-Free Imaging",
       "citedBy": 24
     },
     {
@@ -140,11 +140,11 @@
       "citedBy": 20
     },
     {
-      "title": "Resonant Meta‐Lens in the Visible",
-      "citedBy": 18
+      "title": "Photonic spin filter with dielectric metasurfaces",
+      "citedBy": 19
     },
     {
-      "title": "Photonic spin filter with dielectric metasurfaces",
+      "title": "Resonant Meta‐Lens in the Visible",
       "citedBy": 18
     },
     {
@@ -196,6 +196,10 @@
       "citedBy": 4
     },
     {
+      "title": "Modified MXene Aerogel With Broadband Microwave Absorption Inspired by Melanophila Acuminata Beetle",
+      "citedBy": 3
+    },
+    {
       "title": "Inverse design of metasurface based off-axis image relay",
       "citedBy": 3
     },
@@ -206,10 +210,6 @@
     {
       "title": "Spin-photonic devices based on optical integration of Pancharatnam-Berry phase elements",
       "citedBy": 3
-    },
-    {
-      "title": "Modified MXene Aerogel With Broadband Microwave Absorption Inspired by Melanophila Acuminata Beetle",
-      "citedBy": 2
     },
     {
       "title": "Broadband optical fully differential operation based on the spin-orbit interaction of light",
