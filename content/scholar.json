@@ -1,7 +1,7 @@
 {
   "authorId": "XsS_vrgAAAAJ",
   "citations": {
-    "all": 3395
+    "all": 3397
   },
   "hIndex": {
     "all": 26
@@ -49,7 +49,7 @@
     },
     {
       "title": "Advanced Manufacturing of Dielectric Meta-devices",
-      "citedBy": 106
+      "citedBy": 107
     },
     {
       "title": "Wavelength-independent optical fully differential operation based on the spin–orbit interaction of light",
@@ -168,12 +168,12 @@
       "citedBy": 11
     },
     {
-      "title": "Plan meta-objective for sub-micron quantitative phase imaging",
+      "title": "Varifocal Alvarez metalens array for adaptive light-field imaging",
       "citedBy": 10
     },
     {
-      "title": "Varifocal Alvarez metalens array for adaptive light-field imaging",
-      "citedBy": 9
+      "title": "Plan meta-objective for sub-micron quantitative phase imaging",
+      "citedBy": 10
     },
     {
       "title": "Compact photonic spin filters",
