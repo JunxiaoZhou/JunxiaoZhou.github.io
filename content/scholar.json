@@ -1,7 +1,7 @@
 {
   "authorId": "XsS_vrgAAAAJ",
   "citations": {
-    "all": 3397
+    "all": 3396
   },
   "hIndex": {
     "all": 26
@@ -37,7 +37,7 @@
     },
     {
       "title": "Roadmap on electromagnetic metamaterials and metasurfaces",
-      "citedBy": 129
+      "citedBy": 128
     },
     {
       "title": "Generation of Airy vortex and Airy vector beams based on the modulation of dynamic and geometric phases",
@@ -57,7 +57,7 @@
     },
     {
       "title": "Metasurface enabled high-order differentiator",
-      "citedBy": 96
+      "citedBy": 97
     },
     {
       "title": "Fourier optical spin splitting microscopy",
@@ -168,12 +168,12 @@
       "citedBy": 11
     },
     {
-      "title": "Varifocal Alvarez metalens array for adaptive light-field imaging",
+      "title": "Plan meta-objective for sub-micron quantitative phase imaging",
       "citedBy": 10
     },
     {
-      "title": "Plan meta-objective for sub-micron quantitative phase imaging",
-      "citedBy": 10
+      "title": "Varifocal Alvarez metalens array for adaptive light-field imaging",
+      "citedBy": 9
     },
     {
       "title": "Compact photonic spin filters",
