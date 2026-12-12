@@ -1,7 +1,7 @@
 {
   "authorId": "XsS_vrgAAAAJ",
   "citations": {
-    "all": 3396
+    "all": 3407
   },
   "hIndex": {
     "all": 26
@@ -9,15 +9,15 @@
   "articles": [
     {
       "title": "Optical edge detection based on high-efficiency dielectric metasurface",
-      "citedBy": 553
+      "citedBy": 554
     },
     {
       "title": "Metasurface enabled quantum edge detection",
-      "citedBy": 272
+      "citedBy": 274
     },
     {
       "title": "Generation of perfect vortex and vector beams based on Pancharatnam-Berry phase elements",
-      "citedBy": 269
+      "citedBy": 270
     },
     {
       "title": "Two-dimensional optical spatial differentiation and high-contrast imaging",
@@ -37,7 +37,7 @@
     },
     {
       "title": "Roadmap on electromagnetic metamaterials and metasurfaces",
-      "citedBy": 128
+      "citedBy": 129
     },
     {
       "title": "Generation of Airy vortex and Airy vector beams based on the modulation of dynamic and geometric phases",
@@ -49,7 +49,7 @@
     },
     {
       "title": "Advanced Manufacturing of Dielectric Meta-devices",
-      "citedBy": 107
+      "citedBy": 108
     },
     {
       "title": "Wavelength-independent optical fully differential operation based on the spin–orbit interaction of light",
@@ -73,7 +73,7 @@
     },
     {
       "title": "Single-shot quantitative amplitude and phase imaging based on a pair of all-dielectric metasurfaces",
-      "citedBy": 70
+      "citedBy": 71
     },
     {
       "title": "Optical integration of Pancharatnam-Berry phase lens and dynamical phase lens",
@@ -108,12 +108,12 @@
       "citedBy": 29
     },
     {
-      "title": "A spin controlled wavefront shaping metasurface with low dispersion in visible frequencies",
-      "citedBy": 26
+      "title": "Meta-Device for Field-of-View Tunability via Adaptive Optical Spatial Differentiation",
+      "citedBy": 27
     },
     {
-      "title": "Meta-Device for Field-of-View Tunability via Adaptive Optical Spatial Differentiation",
-      "citedBy": 25
+      "title": "A spin controlled wavefront shaping metasurface with low dispersion in visible frequencies",
+      "citedBy": 26
     },
     {
       "title": "Super resolution label-free dark-field microscopy by deep learning",
@@ -124,16 +124,16 @@
       "citedBy": 24
     },
     {
+      "title": "Tunable meta-device for large depth of field quantitative phase imaging",
+      "citedBy": 22
+    },
+    {
       "title": "Kerr metasurface enabled by metallic quantum wells",
       "citedBy": 22
     },
     {
       "title": "Geometric phase Doppler effect: when structured light meets rotating structured materials",
       "citedBy": 22
-    },
-    {
-      "title": "Tunable meta-device for large depth of field quantitative phase imaging",
-      "citedBy": 21
     },
     {
       "title": "Varifocal Meta‐Lens for Multifunctional Focusing and Imaging",
@@ -169,7 +169,7 @@
     },
     {
       "title": "Plan meta-objective for sub-micron quantitative phase imaging",
-      "citedBy": 10
+      "citedBy": 11
     },
     {
       "title": "Varifocal Alvarez metalens array for adaptive light-field imaging",
