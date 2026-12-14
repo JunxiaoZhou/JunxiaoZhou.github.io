@@ -1,7 +1,7 @@
 {
   "authorId": "XsS_vrgAAAAJ",
   "citations": {
-    "all": 3407
+    "all": 3415
   },
   "hIndex": {
     "all": 26
@@ -9,7 +9,7 @@
   "articles": [
     {
       "title": "Optical edge detection based on high-efficiency dielectric metasurface",
-      "citedBy": 554
+      "citedBy": 555
     },
     {
       "title": "Metasurface enabled quantum edge detection",
@@ -21,7 +21,7 @@
     },
     {
       "title": "Two-dimensional optical spatial differentiation and high-contrast imaging",
-      "citedBy": 190
+      "citedBy": 192
     },
     {
       "title": "Ultrasensitive and real-time detection of chemical reaction rate based on the photonic spin Hall effect",
@@ -45,35 +45,35 @@
     },
     {
       "title": "Goos–Hänchen effect enabled optical differential operation and image edge detection",
-      "citedBy": 110
+      "citedBy": 109
     },
     {
       "title": "Advanced Manufacturing of Dielectric Meta-devices",
       "citedBy": 108
     },
     {
+      "title": "Metasurface enabled high-order differentiator",
+      "citedBy": 98
+    },
+    {
       "title": "Wavelength-independent optical fully differential operation based on the spin–orbit interaction of light",
       "citedBy": 98
     },
     {
-      "title": "Metasurface enabled high-order differentiator",
-      "citedBy": 97
-    },
-    {
       "title": "Fourier optical spin splitting microscopy",
-      "citedBy": 95
+      "citedBy": 96
     },
     {
       "title": "Optical analog computing of two-dimensional spatial differentiation based on the Brewster effect",
-      "citedBy": 91
+      "citedBy": 90
     },
     {
       "title": "Nonlinear computational edge detection metalens",
-      "citedBy": 79
+      "citedBy": 80
     },
     {
       "title": "Single-shot quantitative amplitude and phase imaging based on a pair of all-dielectric metasurfaces",
-      "citedBy": 71
+      "citedBy": 72
     },
     {
       "title": "Optical integration of Pancharatnam-Berry phase lens and dynamical phase lens",
@@ -92,12 +92,12 @@
       "citedBy": 37
     },
     {
-      "title": "Realization of spin-dependent splitting with arbitrary intensity patterns based on all-dielectric metasurfaces",
+      "title": "Eagle‐Eye Inspired Meta‐Device for Phase Imaging",
       "citedBy": 34
     },
     {
-      "title": "Eagle‐Eye Inspired Meta‐Device for Phase Imaging",
-      "citedBy": 33
+      "title": "Realization of spin-dependent splitting with arbitrary intensity patterns based on all-dielectric metasurfaces",
+      "citedBy": 34
     },
     {
       "title": "Spin-dependent manipulating of vector beams by tailoring polarization",
@@ -125,7 +125,7 @@
     },
     {
       "title": "Tunable meta-device for large depth of field quantitative phase imaging",
-      "citedBy": 22
+      "citedBy": 23
     },
     {
       "title": "Kerr metasurface enabled by metallic quantum wells",
@@ -165,7 +165,7 @@
     },
     {
       "title": "Challenges and opportunities of metalenses",
-      "citedBy": 11
+      "citedBy": 12
     },
     {
       "title": "Plan meta-objective for sub-micron quantitative phase imaging",
