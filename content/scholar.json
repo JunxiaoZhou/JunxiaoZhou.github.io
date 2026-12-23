@@ -1,7 +1,7 @@
 {
   "authorId": "XsS_vrgAAAAJ",
   "citations": {
-    "all": 3443
+    "all": 3444
   },
   "hIndex": {
     "all": 26
@@ -9,7 +9,7 @@
   "articles": [
     {
       "title": "Optical edge detection based on high-efficiency dielectric metasurface",
-      "citedBy": 558
+      "citedBy": 559
     },
     {
       "title": "Metasurface enabled quantum edge detection",
