@@ -9,7 +9,7 @@
   "articles": [
     {
       "title": "Optical edge detection based on high-efficiency dielectric metasurface",
-      "citedBy": 559
+      "citedBy": 560
     },
     {
       "title": "Metasurface enabled quantum edge detection",
@@ -33,7 +33,7 @@
     },
     {
       "title": "Broadband photonic spin Hall meta-lens",
-      "citedBy": 134
+      "citedBy": 135
     },
     {
       "title": "Roadmap on electromagnetic metamaterials and metasurfaces",
@@ -85,7 +85,7 @@
     },
     {
       "title": "A review on optical torques: from engineered light fields to objects",
-      "citedBy": 42
+      "citedBy": 41
     },
     {
       "title": "Measurements of Pancharatnam–Berry phase in mode transformations on hybrid-order Poincaré sphere",
@@ -149,7 +149,7 @@
     },
     {
       "title": "Speckle structured illumination endoscopy with enhanced resolution at wide field of view and depth of field",
-      "citedBy": 18
+      "citedBy": 17
     },
     {
       "title": "Manipulating the spin-dependent splitting by geometric Doppler effect",
@@ -168,12 +168,12 @@
       "citedBy": 13
     },
     {
-      "title": "Varifocal Alvarez metalens array for adaptive light-field imaging",
+      "title": "Plan meta-objective for sub-micron quantitative phase imaging",
       "citedBy": 11
     },
     {
-      "title": "Plan meta-objective for sub-micron quantitative phase imaging",
-      "citedBy": 11
+      "title": "Varifocal Alvarez metalens array for adaptive light-field imaging",
+      "citedBy": 10
     },
     {
       "title": "Compact photonic spin filters",
@@ -216,12 +216,12 @@
       "citedBy": 2
     },
     {
-      "title": "Spin-orbit interaction of light on the surface of atomically thin crystals",
+      "title": "Multiwave Lateral Shearing Interferometry for Wavefront Optical Characterization of Metastructures",
       "citedBy": 1
     },
     {
-      "title": "Multiwave Lateral Shearing Interferometry for Wavefront Optical Characterization of Metastructures",
-      "citedBy": 0
+      "title": "Spin-orbit interaction of light on the surface of atomically thin crystals",
+      "citedBy": 1
     },
     {
       "title": "Super resolution label-free imaging by deep learning assisted plasmonic dark-field microscopy",
