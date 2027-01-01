@@ -1,7 +1,7 @@
 {
   "authorId": "XsS_vrgAAAAJ",
   "citations": {
-    "all": 3448
+    "all": 3452
   },
   "hIndex": {
     "all": 26
@@ -85,7 +85,7 @@
     },
     {
       "title": "A review on optical torques: from engineered light fields to objects",
-      "citedBy": 41
+      "citedBy": 42
     },
     {
       "title": "Measurements of Pancharatnam–Berry phase in mode transformations on hybrid-order Poincaré sphere",
@@ -112,16 +112,16 @@
       "citedBy": 27
     },
     {
-      "title": "A spin controlled wavefront shaping metasurface with low dispersion in visible frequencies",
+      "title": "Deep Learning Assisted Plasmonic Dark-Field Microscopy for Super-Resolution Label-Free Imaging",
       "citedBy": 26
     },
     {
-      "title": "Deep Learning Assisted Plasmonic Dark-Field Microscopy for Super-Resolution Label-Free Imaging",
-      "citedBy": 25
+      "title": "Super resolution label-free dark-field microscopy by deep learning",
+      "citedBy": 26
     },
     {
-      "title": "Super resolution label-free dark-field microscopy by deep learning",
-      "citedBy": 25
+      "title": "A spin controlled wavefront shaping metasurface with low dispersion in visible frequencies",
+      "citedBy": 26
     },
     {
       "title": "Tunable meta-device for large depth of field quantitative phase imaging",
@@ -169,7 +169,7 @@
     },
     {
       "title": "Varifocal Alvarez metalens array for adaptive light-field imaging",
-      "citedBy": 11
+      "citedBy": 12
     },
     {
       "title": "Plan meta-objective for sub-micron quantitative phase imaging",
