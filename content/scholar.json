@@ -1,15 +1,15 @@
 {
   "authorId": "XsS_vrgAAAAJ",
   "citations": {
-    "all": 3452
+    "all": 3458
   },
   "hIndex": {
-    "all": 26
+    "all": 27
   },
   "articles": [
     {
       "title": "Optical edge detection based on high-efficiency dielectric metasurface",
-      "citedBy": 560
+      "citedBy": 561
     },
     {
       "title": "Metasurface enabled quantum edge detection",
@@ -17,11 +17,11 @@
     },
     {
       "title": "Generation of perfect vortex and vector beams based on Pancharatnam-Berry phase elements",
-      "citedBy": 270
+      "citedBy": 273
     },
     {
       "title": "Two-dimensional optical spatial differentiation and high-contrast imaging",
-      "citedBy": 193
+      "citedBy": 194
     },
     {
       "title": "Ultrasensitive and real-time detection of chemical reaction rate based on the photonic spin Hall effect",
@@ -113,7 +113,7 @@
     },
     {
       "title": "Deep Learning Assisted Plasmonic Dark-Field Microscopy for Super-Resolution Label-Free Imaging",
-      "citedBy": 26
+      "citedBy": 27
     },
     {
       "title": "Super resolution label-free dark-field microscopy by deep learning",
